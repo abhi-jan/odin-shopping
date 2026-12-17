@@ -1,0 +1,39 @@
+.Home {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  gap: 30px;
+  background-color: #e8f5f2;
+}
+
+.Home h1 {
+  margin: 0;
+  color: #c80a0a;
+  font-size: 80px;
+}
+
+.Home p {
+  margin: 0;
+  color: #555;
+}
+
+.Home button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: #5b3cc4;
+  cursor: pointer;
+}
+
+.Home button:hover {
+  background: #472da3;
+}
+
+
+.Home button a {
+  color: white;
+  text-decoration: none;
+}

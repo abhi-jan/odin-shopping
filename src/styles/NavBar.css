@@ -1,0 +1,42 @@
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 14px 24px;
+  background-color: #e8f5f2;
+  border-bottom: 1px solid #d5e5e1;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.nav-link {
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: #242424;
+  text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.nav-link:hover {
+  background-color: #d7eae5;
+}
+
+.nav-link.active {
+  font-weight: 700;
+  color: #5b3cc4;
+  background-color: #ffffff;
+}
+
+.nav-link.pending {
+  opacity: 0.8;
+}

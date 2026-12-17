@@ -1,0 +1,18 @@
+#store {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+#store > div {
+  display: flex;
+  justify-content: center;
+}
+
+#store .card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 300px;
+  min-height: 460px;
+}
